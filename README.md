@@ -1,11 +1,10 @@
 # Sagar Umamaheswara
 ### SoC Design Engineer — Physical Design, Timing Closure, 3D-IC Integration & EDA Automation @ Intel Corporation (Jan 2018 – Present)
 
-- **Live Portfolio on Vercel:** [https://sagarink572-github-io.vercel.app](https://sagarink572-github-io.vercel.app)
-- **Live Portfolio on GitHub Pages:** [https://sagarink572.github.io](https://sagarink572.github.io)
-- **Download Resume (PDF):** [Sagar_Umamaheswara_Resume.pdf](https://sagarink572-github-io.vercel.app/Sagar_Umamaheswara_Resume.pdf)
-- **Download Resume (DOCX):** [Sagar_Umamaheswara_Resume.docx](https://sagarink572-github-io.vercel.app/Sagar_Umamaheswara_Resume.docx)
-- **LinkedIn:** [linkedin.com/in/sagar-u-a628ab105](https://www.linkedin.com/in/sagar-u-a628ab105) | **Email:** [sagaruec85@gmail.com](mailto:sagaruec85@gmail.com) | **Phone:** +91 8277701996 | **Location:** Bengaluru, India
+- **Live Portfolio (GitHub Pages):** [https://sagarink572.github.io](https://sagarink572.github.io)
+- **Download Resume (PDF):** [Sagar_Umamaheswara_Resume.pdf](https://sagarink572.github.io/Sagar_Umamaheswara_Resume.pdf)
+- **Download Resume (DOCX):** [Sagar_Umamaheswara_Resume.docx](https://sagarink572.github.io/Sagar_Umamaheswara_Resume.docx)
+- **LinkedIn:** [linkedin.com/in/sagaru572](https://www.linkedin.com/in/sagaru572) | **Email:** [sagaruec85@gmail.com](mailto:sagaruec85@gmail.com) | **Phone:** +91 8277701996 | **Location:** Bengaluru, India
 
 ---
 
